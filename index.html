@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WanderWise - Your Ultimate Travel Planning Companion</title>
+    <title data-i18n="page_title">WanderWise - Your Ultimate Travel Planning Companion</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+    <script src="translations2.js"></script>
+    <script src="translations3.js"></script>
+    <script src="i18n.js"></script>
 </head>
 <body>
     <!-- Navigation -->
@@ -17,10 +21,10 @@
                 <span>WanderWise</span>
             </div>
             <ul class="nav-menu">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#testimonials">Reviews</a></li>
-                <li><a href="#download" class="cta-btn">Download Now</a></li>
+                <li><a href="#features" data-i18n="nav_features">Features</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+                <li><a href="#testimonials" data-i18n="nav_reviews">Reviews</a></li>
+                <li><a href="#download" class="cta-btn" data-i18n="nav_download">Download Now</a></li>
             </ul>
             <div class="hamburger">
                 <span></span>
@@ -34,27 +38,27 @@
     <section class="hero">
         <div class="hero-content">
             <div class="hero-text">
-                <h1>Turn Your <span class="highlight">Dream Trips</span> Into Reality</h1>
-                <p>The ultimate travel planning app for adventurers, bloggers, and wanderers. Plan effortlessly, explore confidently, and share your journey with the world.</p>
+                <h1 data-i18n="hero_title">Turn Your <span class="highlight">Dream Trips</span> Into Reality</h1>
+                <p data-i18n="hero_description">The ultimate travel planning app for adventurers, bloggers, and wanderers. Plan effortlessly, explore confidently, and share your journey with the world.</p>
                 <div class="hero-buttons">
                     <a href="https://apps.apple.com/us/app/wanderwise-plan-your-trips/id6738425932" class="btn-primary">
                         <i class="fab fa-apple"></i>
-                        Download on App Store
+                        <span data-i18n="hero_download">Download on App Store</span>
                     </a>
-                    <a href="#features" class="btn-secondary">Learn More</a>
+                    <a href="#features" class="btn-secondary" data-i18n="hero_learn_more">Learn More</a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">$0.99</span>
-                        <span class="stat-label">One-time purchase</span>
+                        <span class="stat-number" data-i18n="hero_stat_price">$0.99</span>
+                        <span class="stat-label" data-i18n="hero_stat_price_label">One-time purchase</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">No Ads</span>
-                        <span class="stat-label">Clean experience</span>
+                        <span class="stat-number" data-i18n="hero_stat_ads">No Ads</span>
+                        <span class="stat-label" data-i18n="hero_stat_ads_label">Clean experience</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">15+</span>
-                        <span class="stat-label">Languages</span>
+                        <span class="stat-number" data-i18n="hero_stat_languages">15+</span>
+                        <span class="stat-label" data-i18n="hero_stat_languages_label">Languages</span>
                     </div>
                 </div>
             </div>
@@ -75,51 +79,51 @@
     <section id="features" class="features">
         <div class="container">
             <div class="section-header">
-                <h2>Everything You Need for Perfect Trips</h2>
-                <p>From planning to sharing, WanderWise has got you covered</p>
+                <h2 data-i18n="features_title">Everything You Need for Perfect Trips</h2>
+                <p data-i18n="features_subtitle">From planning to sharing, WanderWise has got you covered</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-route"></i>
                     </div>
-                    <h3>Smart Trip Planning</h3>
-                    <p>Create detailed itineraries with destinations, dates, and transport details. Our intuitive interface makes planning a breeze.</p>
+                    <h3 data-i18n="feature_planning_title">Smart Trip Planning</h3>
+                    <p data-i18n="feature_planning_desc">Create detailed itineraries with destinations, dates, and transport details. Our intuitive interface makes planning a breeze.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-map-marked-alt"></i>
                     </div>
-                    <h3>Interactive Maps</h3>
-                    <p>Visualize your journey with interactive maps. Explore destinations and navigate with confidence wherever you go.</p>
+                    <h3 data-i18n="feature_maps_title">Interactive Maps</h3>
+                    <p data-i18n="feature_maps_desc">Visualize your journey with interactive maps. Explore destinations and navigate with confidence wherever you go.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-blog"></i>
                     </div>
-                    <h3>Travel Blogging</h3>
-                    <p>Create stunning travel blogs with photos and export them to PDF. Share your adventures with friends and family.</p>
+                    <h3 data-i18n="feature_blog_title">Travel Blogging</h3>
+                    <p data-i18n="feature_blog_desc">Create stunning travel blogs with photos and export them to PDF. Share your adventures with friends and family.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-users"></i>
                     </div>
-                    <h3>Travel Community</h3>
-                    <p>Connect with fellow travelers in our forums. Share tips, get advice, and discover hidden gems from locals.</p>
+                    <h3 data-i18n="feature_community_title">Travel Community</h3>
+                    <p data-i18n="feature_community_desc">Connect with fellow travelers in our forums. Share tips, get advice, and discover hidden gems from locals.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-cloud-sun"></i>
                     </div>
-                    <h3>Weather Forecasts</h3>
-                    <p>Check destination weather directly in the app. Plan your activities based on accurate weather predictions.</p>
+                    <h3 data-i18n="feature_weather_title">Weather Forecasts</h3>
+                    <p data-i18n="feature_weather_desc">Check destination weather directly in the app. Plan your activities based on accurate weather predictions.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
                         <i class="fas fa-leaf"></i>
                     </div>
-                    <h3>Eco-Friendly Options</h3>
-                    <p>Discover sustainable travel options for a greener journey. Make environmentally conscious travel choices.</p>
+                    <h3 data-i18n="feature_eco_title">Eco-Friendly Options</h3>
+                    <p data-i18n="feature_eco_desc">Discover sustainable travel options for a greener journey. Make environmentally conscious travel choices.</p>
                 </div>
             </div>
         </div>
@@ -128,50 +132,50 @@
     <section id="gallery" class="gallery">
         <div class="container">
             <div class="section-header">
-                <h2>See WanderWise in Action</h2>
-                <p>Discover how WanderWise transforms your travel experience</p>
+                <h2 data-i18n="gallery_title">See WanderWise in Action</h2>
+                <p data-i18n="gallery_subtitle">Discover how WanderWise transforms your travel experience</p>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item">
                     <img src="460x998bb-2.webp" alt="Trip Planning Interface">
                     <div class="gallery-overlay">
-                        <h4>Plan Your Journey</h4>
-                        <p>Intuitive trip planning interface</p>
+                        <h4 data-i18n="gallery_item1_title">Plan Your Journey</h4>
+                        <p data-i18n="gallery_item1_desc">Intuitive trip planning interface</p>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="460x998bb-3.webp" alt="Interactive Maps">
                     <div class="gallery-overlay">
-                        <h4>Explore with Maps</h4>
-                        <p>Interactive mapping features</p>
+                        <h4 data-i18n="gallery_item2_title">Explore with Maps</h4>
+                        <p data-i18n="gallery_item2_desc">Interactive mapping features</p>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="460x998bb-4.webp" alt="Travel Blog Creation">
                     <div class="gallery-overlay">
-                        <h4>Create Travel Blogs</h4>
-                        <p>Share your adventures</p>
+                        <h4 data-i18n="gallery_item3_title">Create Travel Blogs</h4>
+                        <p data-i18n="gallery_item3_desc">Share your adventures</p>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="460x998bb-5.webp" alt="Weather Integration">
                     <div class="gallery-overlay">
-                        <h4>Weather Forecasts</h4>
-                        <p>Stay prepared for any weather</p>
+                        <h4 data-i18n="gallery_item4_title">Weather Forecasts</h4>
+                        <p data-i18n="gallery_item4_desc">Stay prepared for any weather</p>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="460x998bb-6.webp" alt="Packing Lists">
                     <div class="gallery-overlay">
-                        <h4>Stay Organized</h4>
-                        <p>Packing lists and reminders</p>
+                        <h4 data-i18n="gallery_item5_title">Stay Organized</h4>
+                        <p data-i18n="gallery_item5_desc">Packing lists and reminders</p>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="460x998bb-7.webp" alt="Community Features">
                     <div class="gallery-overlay">
-                        <h4>Travel Community</h4>
-                        <p>Connect with fellow travelers</p>
+                        <h4 data-i18n="gallery_item6_title">Travel Community</h4>
+                        <p data-i18n="gallery_item6_desc">Connect with fellow travelers</p>
                     </div>
                 </div>
             </div>
@@ -182,30 +186,30 @@
     <section class="new-features">
         <div class="container">
             <div class="section-header">
-                <h2>Latest Updates</h2>
-                <p>New features to enhance your travel experience</p>
+                <h2 data-i18n="updates_title">Latest Updates</h2>
+                <p data-i18n="updates_subtitle">New features to enhance your travel experience</p>
             </div>
             <div class="updates-grid">
                 <div class="update-card">
                     <div class="update-icon">
                         <i class="fas fa-clock"></i>
                     </div>
-                    <h3>Trip Countdown Timer</h3>
-                    <p>See the days, hours, and minutes left until your next adventure! Build excitement as your departure approaches.</p>
+                    <h3 data-i18n="update_countdown_title">Trip Countdown Timer</h3>
+                    <p data-i18n="update_countdown_desc">See the days, hours, and minutes left until your next adventure! Build excitement as your departure approaches.</p>
                 </div>
                 <div class="update-card">
                     <div class="update-icon">
                         <i class="fas fa-heart"></i>
                     </div>
-                    <h3>Favorite Spots List</h3>
-                    <p>Save and revisit your favorite restaurants, attractions, and accommodations for future trips.</p>
+                    <h3 data-i18n="update_favorites_title">Favorite Spots List</h3>
+                    <p data-i18n="update_favorites_desc">Save and revisit your favorite restaurants, attractions, and accommodations for future trips.</p>
                 </div>
                 <div class="update-card">
                     <div class="update-icon">
                         <i class="fas fa-seedling"></i>
                     </div>
-                    <h3>Eco-Friendly Suggestions</h3>
-                    <p>Explore sustainable travel options and make environmentally conscious choices for a greener journey.</p>
+                    <h3 data-i18n="update_eco_title">Eco-Friendly Suggestions</h3>
+                    <p data-i18n="update_eco_desc">Explore sustainable travel options and make environmentally conscious choices for a greener journey.</p>
                 </div>
             </div>
         </div>
@@ -215,8 +219,8 @@
     <section id="testimonials" class="testimonials">
         <div class="container">
             <div class="section-header">
-                <h2>What Travelers Say</h2>
-                <p>Join thousands of happy travelers using WanderWise</p>
+                <h2 data-i18n="testimonials_title">What Travelers Say</h2>
+                <p data-i18n="testimonials_subtitle">Join thousands of happy travelers using WanderWise</p>
             </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
@@ -228,15 +232,15 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <p>"WanderWise has completely transformed how I plan my trips. The blog feature is perfect for documenting my adventures!"</p>
+                        <p data-i18n="testimonial1_text">"WanderWise has completely transformed how I plan my trips. The blog feature is perfect for documenting my adventures!"</p>
                     </div>
                     <div class="testimonial-author">
                         <div class="author-avatar">
                             <i class="fas fa-user-circle"></i>
                         </div>
                         <div class="author-info">
-                            <h4>Sarah M.</h4>
-                            <span>Travel Blogger</span>
+                            <h4 data-i18n="testimonial1_name">Sarah M.</h4>
+                            <span data-i18n="testimonial1_role">Travel Blogger</span>
                         </div>
                     </div>
                 </div>
@@ -249,15 +253,15 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <p>"The interactive maps and weather integration make this app indispensable for any traveler. Highly recommended!"</p>
+                        <p data-i18n="testimonial2_text">"The interactive maps and weather integration make this app indispensable for any traveler. Highly recommended!"</p>
                     </div>
                     <div class="testimonial-author">
                         <div class="author-avatar">
                             <i class="fas fa-user-circle"></i>
                         </div>
                         <div class="author-info">
-                            <h4>Mike R.</h4>
-                            <span>Adventure Traveler</span>
+                            <h4 data-i18n="testimonial2_name">Mike R.</h4>
+                            <span data-i18n="testimonial2_role">Adventure Traveler</span>
                         </div>
                     </div>
                 </div>
@@ -270,15 +274,15 @@
                             <i class="fas fa-star"></i>
                             <i class="fas fa-star"></i>
                         </div>
-                        <p>"Love the community features! Getting tips from fellow travelers has made my trips so much better."</p>
+                        <p data-i18n="testimonial3_text">"Love the community features! Getting tips from fellow travelers has made my trips so much better."</p>
                     </div>
                     <div class="testimonial-author">
                         <div class="author-avatar">
                             <i class="fas fa-user-circle"></i>
                         </div>
                         <div class="author-info">
-                            <h4>Emma L.</h4>
-                            <span>Solo Traveler</span>
+                            <h4 data-i18n="testimonial3_name">Emma L.</h4>
+                            <span data-i18n="testimonial3_role">Solo Traveler</span>
                         </div>
                     </div>
                 </div>
@@ -291,29 +295,29 @@
         <div class="container">
             <div class="download-content">
                 <div class="download-text">
-                    <h2>Ready to Start Your Next Adventure?</h2>
-                    <p>Join thousands of travelers who trust WanderWise to plan their perfect trips. Download now and get started for just $0.99 - no subscriptions, no hidden fees.</p>
+                    <h2 data-i18n="download_title">Ready to Start Your Next Adventure?</h2>
+                    <p data-i18n="download_description">Join thousands of travelers who trust WanderWise to plan their perfect trips. Download now and get started for just $0.99 - no subscriptions, no hidden fees.</p>
                     <div class="download-features">
                         <div class="feature-check">
                             <i class="fas fa-check"></i>
-                            <span>One-time purchase - $0.99</span>
+                            <span data-i18n="download_check1">One-time purchase - $0.99</span>
                         </div>
                         <div class="feature-check">
                             <i class="fas fa-check"></i>
-                            <span>No ads or subscriptions</span>
+                            <span data-i18n="download_check2">No ads or subscriptions</span>
                         </div>
                         <div class="feature-check">
                             <i class="fas fa-check"></i>
-                            <span>Works on iPhone, iPad & Mac</span>
+                            <span data-i18n="download_check3">Works on iPhone, iPad & Mac</span>
                         </div>
                         <div class="feature-check">
                             <i class="fas fa-check"></i>
-                            <span>Available in 15+ languages</span>
+                            <span data-i18n="download_check4">Available in 15+ languages</span>
                         </div>
                     </div>
                     <a href="https://apps.apple.com/us/app/wanderwise-plan-your-trips/id6738425932" class="btn-download">
                         <i class="fab fa-apple"></i>
-                        Download on the App Store
+                        <span data-i18n="download_button">Download on the App Store</span>
                     </a>
                 </div>
                 <div class="download-image">
@@ -334,29 +338,29 @@
                         <i class="fas fa-compass"></i>
                         <span>WanderWise</span>
                     </div>
-                    <p>Your ultimate travel planning companion. Turn your dream trips into reality.</p>
+                    <p data-i18n="footer_description">Your ultimate travel planning companion. Turn your dream trips into reality.</p>
                 </div>
                 <div class="footer-links">
                     <div class="footer-column">
-                        <h4>App</h4>
+                        <h4 data-i18n="footer_app">App</h4>
                         <ul>
-                            <li><a href="#features">Features</a></li>
-                            <li><a href="#gallery">Screenshots</a></li>
-                            <li><a href="https://apps.apple.com/us/app/wanderwise-plan-your-trips/id6738425932">Download</a></li>
+                            <li><a href="#features" data-i18n="footer_features">Features</a></li>
+                            <li><a href="#gallery" data-i18n="footer_screenshots">Screenshots</a></li>
+                            <li><a href="https://apps.apple.com/us/app/wanderwise-plan-your-trips/id6738425932" data-i18n="footer_download">Download</a></li>
                         </ul>
                     </div>
                     <div class="footer-column">
-                        <h4>Support</h4>
+                        <h4 data-i18n="footer_support">Support</h4>
                         <ul>
-                            <li><a href="#">Help Center</a></li>
-                            <li><a href="#">Contact Us</a></li>
-                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#" data-i18n="footer_help">Help Center</a></li>
+                            <li><a href="#" data-i18n="footer_contact">Contact Us</a></li>
+                            <li><a href="#" data-i18n="footer_privacy">Privacy Policy</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 WanderWise. All rights reserved.</p>
+                <p data-i18n="footer_copyright">&copy; 2024 WanderWise. All rights reserved.</p>
                 <div class="footer-social">
                     <a href="#"><i class="fab fa-twitter"></i></a>
                     <a href="#"><i class="fab fa-instagram"></i></a>
